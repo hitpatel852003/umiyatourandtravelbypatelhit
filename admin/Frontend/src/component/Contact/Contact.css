@@ -1,0 +1,90 @@
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.contact-table th,
+.contact-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact-table thead {
+  background-color: #2d4f83;
+  color: white;
+}
+
+.col-name {
+  width: 200px; /* Increased space for Name column */
+}
+
+.col-subject{
+  width: 150px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Title Style */
+.styled-title {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.styled-title h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #2d4f83 !important;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.styled-title .subtitle {
+  font-size: 18px;
+  color: #555 !important;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.custom-underline {
+  width: 100px;
+  height: 4px;
+  background-color: #f77f00;
+  margin: 24px auto 0;
+  border-radius: 3px;
+  animation: pulseOrange 2s infinite ease-in-out;
+}
+
+@media (max-width: 1024px) {
+  .styled-title h2 { font-size: 36px; }
+}
+
+@media (max-width: 768px) {
+  .styled-title h2 { font-size: 30px; }
+  .styled-title .subtitle { font-size: 16px; }
+  .custom-underline { width: 70px; }
+}
+
+@media (max-width: 480px) {
+  .styled-title h2 { font-size: 26px; }
+  .styled-title .subtitle { font-size: 15px; }
+}
+
+@media (max-width: 344px) {
+  .styled-title h2 { font-size: 22px; }
+  .styled-title .subtitle { font-size: 14px; }
+}

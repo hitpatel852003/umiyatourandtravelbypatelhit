@@ -1,0 +1,137 @@
+.package-card {
+  width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  transition: transform 0.2s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+}
+
+.package-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.package-content {
+  padding: 16px;
+}
+
+.package-duration {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.package-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.package-location {
+  font-size: 14px;
+  color: #444;
+  margin: 4px 0 12px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 10px 0;
+}
+
+.package-price-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.discount-badge {
+  background-color: #d7f8e7;
+  color: #009f3f;
+  padding: 4px 8px;
+  font-size: 13px;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+.price-details {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.current-price {
+  font-size: 18px;
+  color: #e53935;
+  font-weight: bold;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .package-card {
+    width: 240px;
+  }
+  .package-image {
+    height: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .package-card {
+    width: 220px;
+  }
+  .package-title {
+    font-size: 15px;
+  }
+  .current-price {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .package-card {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+  .package-image {
+    height: 150px;
+  }
+  .package-title {
+    font-size: 14px;
+  }
+  .package-location {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 344px) {
+  .package-content {
+    padding: 12px;
+  }
+  .package-title {
+    font-size: 13px;
+  }
+  .package-location {
+    font-size: 12px;
+  }
+  .current-price {
+    font-size: 15px;
+  }
+  .old-price {
+    font-size: 12px;
+  }
+}

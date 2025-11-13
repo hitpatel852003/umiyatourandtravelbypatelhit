@@ -1,0 +1,210 @@
+/* ===== Navbar Glass Background ===== */
+.navbar-glass {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: #d2d9d8;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ===== Container ===== */
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* ===== Logo Section ===== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #3b2b1d;
+  text-decoration: none;
+  line-height: 1.2;
+  max-width: 100%;
+}
+
+.logo-icon {
+  height: 42px;
+  margin-right: 6px;
+}
+
+.brand-text {
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  gap: 4px;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.brand-umiya {
+  color: #2d4f83;
+}
+
+.brand-tour {
+  color: #f77f00;
+}
+
+/* ===== Navigation Menu ===== */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #2d4f83 !important; 
+  font-weight: 500;
+  padding: 8px 12px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+/* background-color: #2d4f83; */
+
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: #f77f00;
+  transition: width 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+/* On hover and active */
+.nav-link:hover,
+.nav-link.active {
+  color:  #f77f00; /* ✅ orange highlight on hover/active */
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+  background-color: #f77f00;
+}
+
+/* ===== Right Icon or CTA ===== */
+.nav-icon-right {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon-right {
+  height: 42px;
+}
+
+.btn-nav {
+  background-color: #2d4f83;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-nav:hover {
+  background-color: #f77f00;
+}
+
+/* ===== Hamburger ===== */
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #2d4f83;
+  margin-left: auto;
+}
+
+/* ===== Mobile View ===== */
+@media screen and (max-width: 960px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    background: #ffffff;
+    width: 100%;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 16px 0;
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .nav-item {
+    margin: 12px 0;
+  }
+
+  .nav-icon-right {
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .navbar-container {
+    flex-wrap: wrap;
+    padding: 10px 8px;
+  }
+}
+
+/* ===== Fix for All Small Sizes (344px - 500px) ===== */
+@media screen and (max-width: 500px) {
+  .navbar-logo {
+    font-size: 1.2rem;
+    flex-direction: row;
+    max-width: 100%;
+  }
+
+  .logo-icon {
+    height: 36px;
+  }
+
+  .brand-umiya,
+  .brand-tour {
+    font-size: 1rem;
+    line-height: 1.1;
+    margin-right: 2px;
+  }
+
+  .menu-icon {
+    font-size: 1.8rem;
+  }
+
+  .btn-nav {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 6px 10px;
+  }
+}

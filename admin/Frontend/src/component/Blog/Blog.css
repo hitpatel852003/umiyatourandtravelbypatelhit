@@ -1,0 +1,278 @@
+/* Image Slider */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.slide {
+  position: relative;
+}
+
+.slide-image {
+  width: 100%;
+  height: 65vh;
+  object-fit: cover;
+}
+
+.slide-text {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  z-index: 10;
+  color: white;
+  max-width: 600px;
+}
+
+.slide-text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+  border-radius: 5px;
+}
+
+@media (max-width: 1024px) {
+  .slide-text h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide-text h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-text h1 {
+    font-size: 1.4rem;
+  }
+  .slide-text {
+    top: 20%;
+    left: 3%;
+  }
+}
+
+@media (max-width: 344px) {
+  .slide-text h1 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Title Style */
+.styled-title {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.styled-title h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #2d4f83 !important;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.styled-title .subtitle {
+  font-size: 18px;
+  color: #555 !important;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.custom-underline {
+  width: 100px;
+  height: 4px;
+  background-color: #f77f00;
+  margin: 24px auto 0;
+  border-radius: 3px;
+  animation: pulseOrange 2s infinite ease-in-out;
+}
+
+@media (max-width: 1024px) {
+  .styled-title h2 { font-size: 36px; }
+}
+
+@media (max-width: 768px) {
+  .styled-title h2 { font-size: 30px; }
+  .styled-title .subtitle { font-size: 16px; }
+  .custom-underline { width: 70px; }
+}
+
+@media (max-width: 480px) {
+  .styled-title h2 { font-size: 26px; }
+  .styled-title .subtitle { font-size: 15px; }
+}
+
+@media (max-width: 344px) {
+  .styled-title h2 { font-size: 22px; }
+  .styled-title .subtitle { font-size: 14px; }
+}
+
+/* Blog Card CSS */
+.blog-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.blog-card {
+  width: 320px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  background-color: #fff;
+  padding-bottom: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.blog-tags {
+  margin: 15px 0;
+  font-size: 13px;
+  color: #0a1a3a;
+}
+
+.blog-tags span::after {
+  content: " ♦ ";
+  margin: 0 5px;
+}
+
+.blog-tags span:last-child::after {
+  content: "";
+}
+
+.blog-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  padding: 0 10px;
+}
+
+.underline {
+  width: 30px;
+  height: 2px;
+  background: #0a1a3a;
+  margin: 10px auto;
+}
+
+.blog-description {
+  padding: 0 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.read-more-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #0a1a3a;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background: orange;
+}
+
+/* Form */
+form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 1024px) {
+  .container { padding: 18px; }
+}
+
+@media (max-width: 768px) {
+  .container { padding: 15px; }
+  .title { font-size: 15px; }
+  .input { font-size: 13px; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 12px; }
+  .title { font-size: 14px; }
+  .input { font-size: 12px; }
+  button[type="submit"] { font-size: 14px; padding: 8px; }
+}
+
+@media (max-width: 344px) {
+  .title { font-size: 13px; }
+  .input { font-size: 11px; padding: 8px; }
+  button[type="submit"] { font-size: 13px; padding: 7px; }
+}

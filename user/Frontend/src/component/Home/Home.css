@@ -1,0 +1,450 @@
+/* ========== Base Reset ========== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========== Section Padding ========== */
+.section,
+.international-section,
+.destination-carousel-container,
+.testimonial-wrapper,
+.blog-section,
+.contact-section {
+  padding: 40px 16px;
+}
+
+/* ========== TITLE STYLING ========== */
+.styled-title {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.styled-title h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #2d4f83 !important;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.styled-title .subtitle {
+  font-size: 18px;
+  color: #555 !important;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.custom-underline {
+  width: 100px;
+  height: 4px;
+  background-color: #f77f00;
+  margin: 24px auto 0;
+  border-radius: 3px;
+  animation: pulseOrange 2s infinite ease-in-out;
+}
+
+@media (max-width: 768px) {
+  .styled-title h2 {
+    font-size: 30px;
+  }
+  .styled-title .subtitle {
+    font-size: 16px;
+  }
+  .custom-underline {
+    width: 70px;
+  }
+}
+
+@media (max-width: 360px) {
+  .styled-title h2 {
+    font-size: 24px;
+  }
+  .styled-title .subtitle {
+    font-size: 14px;
+  }
+}
+
+/* ========== SERVICES ========== */
+.services-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.services-section{
+  padding: 16px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 40px 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.service-card .icon {
+  font-size: 36px;
+  margin-bottom: 16px;
+  color: #2d4f83;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.service-card:hover {
+  background-color: #2d4f83;
+  color: #fff;
+  transform: translateY(-10px);
+}
+
+.service-card:hover .icon,
+.service-card:hover p {
+  color: #fff;
+}
+
+/* ========== DESTINATIONS ========== */
+.destination-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.destination-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  width: 240px;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.destination-card h3 {
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d4f83;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+}
+
+@media (max-width: 768px) {
+  .destination-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* blog */
+.blog-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 55px;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.blog-card {
+  width: 320px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  background-color: #fff;
+  padding-bottom: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.blog-tags {
+  margin: 15px 0;
+  font-size: 13px;
+  color: #0a1a3a;
+}
+
+.blog-tags span::after {
+  content: " ♦ ";
+  margin: 0 5px;
+}
+
+.blog-tags span:last-child::after {
+  content: "";
+}
+
+.blog-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #555;
+  padding: 0 10px;
+}
+
+.underline {
+  width: 30px;
+  height: 2px;
+  background: #0a1a3a;
+  margin: 10px auto;
+}
+
+.blog-description {
+  padding: 0 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.read-more-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #0a1a3a;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background: #f77f00;
+}
+
+/* review  */
+.container {
+  max-width: 1200px; /* Increase this value if needed */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.testimonial-wrapper {
+  position: relative;
+  padding: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+.testimonial-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonial-carousel {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+.testimonial-card {
+  flex: 0 0 auto;
+  width: 300px;
+  background: white;
+  border-radius: 5px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.review-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.stars {
+  padding: 8px 15px 0;
+  color: gold;
+  font-size: 1.1rem;
+}
+
+.review-text {
+  padding: 5px 15px;
+  font-size: 0.95rem;
+  color: #333;
+  min-height: 100px;
+}
+
+.readmore {
+  color: #888;
+  font-size: 0.85rem;
+  padding: 0 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin-top: auto;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.location {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  z-index: 2;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+/* Existing CSS above remains unchanged */
+
+/* ===================== RESPONSIVE FIXES ===================== */
+
+/* Large tablets and small laptops */
+@media (max-width: 1024px) {
+  .styled-title h2 {
+    font-size: 36px;
+  }
+  .styled-title .subtitle {
+    font-size: 16px;
+  }
+  .services-grid {
+    gap: 16px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .styled-title h2 {
+    font-size: 28px;
+  }
+  .styled-title .subtitle {
+    font-size: 15px;
+  }
+  .destination-card {
+    width: 100%;
+    max-width: 320px;
+  }
+  .blog-section {
+    gap: 30px;
+  }
+  .testimonial-card {
+    width: 260px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .styled-title h2 {
+    font-size: 22px;
+  }
+  .styled-title .subtitle {
+    font-size: 14px;
+  }
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .service-card {
+    padding: 24px 16px;
+  }
+  .destination-card {
+    width: 100%;
+  }
+  .blog-card {
+    width: 100%;
+    max-width: 320px;
+  }
+  .testimonial-card {
+    width: 240px;
+  }
+}
+
+/* Very small devices (344px and below) */
+@media (max-width: 344px) {
+  .styled-title h2 {
+    font-size: 20px;
+  }
+  .styled-title .subtitle {
+    font-size: 13px;
+  }
+  .custom-underline {
+    width: 50px;
+  }
+  .service-card {
+    padding: 20px 12px;
+  }
+  .blog-card {
+    width: 100%;
+    padding-bottom: 15px;
+  }
+  .testimonial-card {
+    width: 220px;
+  }
+}

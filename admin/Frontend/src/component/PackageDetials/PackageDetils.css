@@ -1,0 +1,183 @@
+/* ========================
+   Package Details Styling
+   ======================== */
+
+.package-detail-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background: #f9fafc;
+  min-height: 100vh;
+}
+
+/* Heading */
+.package-detail-container h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0d47a1;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.package-detail-container .divider {
+  width: 70px;
+  height: 4px;
+  background: #ff9800;
+  margin: 10px auto 30px auto;
+  border-radius: 5px;
+}
+
+/* Form */
+.package-detail-form {
+  background: #fff;
+  padding: 35px;
+  width: 100%;
+  max-width: 650px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.package-detail-form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.package-detail-form input,
+.package-detail-form select,
+.package-detail-form textarea {
+  padding: 12px 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%;
+  background: #fafafa;
+}
+
+.package-detail-form input:focus,
+.package-detail-form select:focus,
+.package-detail-form textarea:focus {
+  border-color: #1a73e8;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+.package-detail-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Buttons */
+.package-detail-form button {
+  background: #1a73e8;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.package-detail-form button:hover {
+  background: #0d47a1;
+  transform: translateY(-2px);
+}
+
+.package-detail-form button:active {
+  transform: scale(0.98);
+}
+
+/* Cancel Button */
+.package-detail-form .cancel-btn {
+  background: #f1f1f1;
+  color: #333;
+}
+
+.package-detail-form .cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+/* Details List */
+.package-detail-list {
+  margin-top: 50px;
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  gap: 20px;
+}
+
+.package-detail-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.package-detail-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+}
+
+.package-detail-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.package-detail-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.package-detail-card p strong {
+  color: #0d47a1;
+}
+
+.package-detail-card .actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.package-detail-card .actions button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Edit Button */
+.package-detail-card .actions button:first-child {
+  background: #ffc107;
+  color: #000;
+}
+
+.package-detail-card .actions button:first-child:hover {
+  background: #e0a800;
+}
+
+/* Delete Button */
+.package-detail-card .actions button:last-child {
+  background: #dc3545;
+  color: #fff;
+}
+
+.package-detail-card .actions button:last-child:hover {
+  background: #b52a37;
+}
